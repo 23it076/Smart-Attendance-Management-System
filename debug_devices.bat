@@ -1,0 +1,6 @@
+@echo off
+echo Running flutter devices...
+call flutter devices > devices.txt 2>&1
+echo Running flutter doctor...
+call flutter doctor > doctor.txt 2>&1
+echo DONE > done.txt
