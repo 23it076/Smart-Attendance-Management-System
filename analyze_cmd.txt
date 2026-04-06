@@ -1,0 +1,9 @@
+Analyzing smart_attend...                                       
+
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\auth_screen.dart:83:19 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\auth_service.dart:28:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\auth_service.dart:43:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\auth_service.dart:58:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\auth_service.dart:68:7 - avoid_print
+   info - The imported package 'firebase_core' isn't a dependency of the importing package - lib\main.dart:2:8 - depend_on_referenced_packages
+
