@@ -1,5 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<<<<<<< HEAD
     <uses-permission android:name="android.permission.CAMERA" />
+=======
+>>>>>>> e48eb0385cdb47cd3533c1d774fb4d8e536b2cf8
     <application
         android:label="smart_attend"
         android:name="${applicationName}"
